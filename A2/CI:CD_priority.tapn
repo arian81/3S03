@@ -1,0 +1,1302 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<pnml xmlns="http://www.informatik.hu-berlin.de/top/pnml/ptNetb">
+  <declaration>
+    <structure>
+      <declarations>
+        <namedsort id="dot" name="dot">
+          <dot/>
+        </namedsort>
+      </declarations>
+    </structure>
+  </declaration>
+  <net active="true" id="TAPN1" type="P/T net">
+    <place displayName="true" id="stagingBuffer" initialMarking="3" invariant="&lt; inf" name="stagingBuffer" nameOffsetX="0" nameOffsetY="0" positionX="390" positionY="390">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+      <hlinitialMarking>
+        <text>3'dot</text>
+        <structure>
+          <add>
+            <subterm>
+              <numberof>
+                <subterm>
+                  <numberconstant value="3">
+                    <positive/>
+                  </numberconstant>
+                </subterm>
+                <subterm>
+                  <useroperator declaration="dot"/>
+                </subterm>
+              </numberof>
+            </subterm>
+          </add>
+        </structure>
+      </hlinitialMarking>
+    </place>
+    <place displayName="true" id="validationService" initialMarking="1" invariant="&lt; inf" name="validationService" nameOffsetX="0" nameOffsetY="0" positionX="645" positionY="405">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+      <hlinitialMarking>
+        <text>1'dot</text>
+        <structure>
+          <add>
+            <subterm>
+              <numberof>
+                <subterm>
+                  <numberconstant value="1">
+                    <positive/>
+                  </numberconstant>
+                </subterm>
+                <subterm>
+                  <useroperator declaration="dot"/>
+                </subterm>
+              </numberof>
+            </subterm>
+          </add>
+        </structure>
+      </hlinitialMarking>
+    </place>
+    <place displayName="true" id="packageIsInVerificationReg" initialMarking="0" invariant="&lt; inf" name="packageIsInVerificationReg" nameOffsetX="0" nameOffsetY="0" positionX="810" positionY="255">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="requestReadyForProcessingReg" initialMarking="0" invariant="&lt; inf" name="requestReadyForProcessingReg" nameOffsetX="0" nameOffsetY="0" positionX="300" positionY="255">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+      <hlinitialMarking>
+        <text>0'dot</text>
+        <structure>
+          <add>
+            <subterm>
+              <numberof>
+                <subterm>
+                  <numberconstant value="0">
+                    <positive/>
+                  </numberconstant>
+                </subterm>
+                <subterm>
+                  <useroperator declaration="dot"/>
+                </subterm>
+              </numberof>
+            </subterm>
+          </add>
+        </structure>
+      </hlinitialMarking>
+    </place>
+    <place displayName="true" id="requestInStagingReg" initialMarking="0" invariant="&lt; inf" name="requestInStagingReg" nameOffsetX="0" nameOffsetY="0" positionX="510" positionY="255">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="updateVerifiedReg" initialMarking="0" invariant="&lt; inf" name="updateVerifiedReg" nameOffsetX="0" nameOffsetY="0" positionX="1035" positionY="255">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="deploymentManager" initialMarking="1" invariant="&lt; inf" name="deploymentManager" nameOffsetX="0" nameOffsetY="0" positionX="165" positionY="930">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+      <hlinitialMarking>
+        <text>1'dot</text>
+        <structure>
+          <add>
+            <subterm>
+              <numberof>
+                <subterm>
+                  <numberconstant value="1">
+                    <positive/>
+                  </numberconstant>
+                </subterm>
+                <subterm>
+                  <useroperator declaration="dot"/>
+                </subterm>
+              </numberof>
+            </subterm>
+          </add>
+        </structure>
+      </hlinitialMarking>
+    </place>
+    <place displayName="true" id="packageIsInVerificationCrit" initialMarking="0" invariant="&lt; inf" name="packageIsInVerificationCrit" nameOffsetX="0" nameOffsetY="0" positionX="810" positionY="600">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="requestReadyForProcessingCrit" initialMarking="0" invariant="&lt; inf" name="requestReadyForProcessingCrit" nameOffsetX="0" nameOffsetY="0" positionX="300" positionY="600">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="requestInStagingCrit" initialMarking="0" invariant="&lt; inf" name="requestInStagingCrit" nameOffsetX="0" nameOffsetY="0" positionX="510" positionY="600">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+      <hlinitialMarking>
+        <text>0'dot</text>
+        <structure>
+          <add>
+            <subterm>
+              <numberof>
+                <subterm>
+                  <numberconstant value="0">
+                    <positive/>
+                  </numberconstant>
+                </subterm>
+                <subterm>
+                  <useroperator declaration="dot"/>
+                </subterm>
+              </numberof>
+            </subterm>
+          </add>
+        </structure>
+      </hlinitialMarking>
+    </place>
+    <place displayName="true" id="updateVerifiedCrit" initialMarking="0" invariant="&lt; inf" name="updateVerifiedCrit" nameOffsetX="0" nameOffsetY="0" positionX="1020" positionY="600">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="updateDispatchedWorker1" initialMarking="0" invariant="&lt; inf" name="updateDispatchedWorker1" nameOffsetX="0" nameOffsetY="0" positionX="615" positionY="780">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+      <hlinitialMarking>
+        <text>0'dot</text>
+        <structure>
+          <add>
+            <subterm>
+              <numberof>
+                <subterm>
+                  <numberconstant value="0">
+                    <positive/>
+                  </numberconstant>
+                </subterm>
+                <subterm>
+                  <useroperator declaration="dot"/>
+                </subterm>
+              </numberof>
+            </subterm>
+          </add>
+        </structure>
+      </hlinitialMarking>
+    </place>
+    <place displayName="true" id="updateIsBeingDeployedWorker1" initialMarking="0" invariant="&lt; inf" name="updateIsBeingDeployedWorker1" nameOffsetX="0" nameOffsetY="0" positionX="960" positionY="780">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="completion" initialMarking="0" invariant="&lt; inf" name="completion" nameOffsetX="0" nameOffsetY="0" positionX="1125" positionY="945">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="updateDispatchedWorker2" initialMarking="0" invariant="&lt; inf" name="updateDispatchedWorker2" nameOffsetX="0" nameOffsetY="0" positionX="615" positionY="1125">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="updateIsBeingDeployedWorker2" initialMarking="0" invariant="&lt; inf" name="updateIsBeingDeployedWorker2" nameOffsetX="0" nameOffsetY="0" positionX="960" positionY="1125">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="updateIsBeingDispatched" initialMarking="0" invariant="&lt; inf" name="updateIsBeingDispatched" nameOffsetX="0" nameOffsetY="0" positionX="390" positionY="945">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+    </place>
+    <place displayName="true" id="generator" initialMarking="1" invariant="&lt; inf" name="generator" nameOffsetX="0" nameOffsetY="0" positionX="120" positionY="405">
+      <type>
+        <text>dot</text>
+        <structure>
+          <usersort declaration="dot"/>
+        </structure>
+      </type>
+      <hlinitialMarking>
+        <text>1'dot</text>
+        <structure>
+          <add>
+            <subterm>
+              <numberof>
+                <subterm>
+                  <numberconstant value="1">
+                    <positive/>
+                  </numberconstant>
+                </subterm>
+                <subterm>
+                  <useroperator declaration="dot"/>
+                </subterm>
+              </numberof>
+            </subterm>
+          </add>
+        </structure>
+      </hlinitialMarking>
+    </place>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="requestArrivedReg" infiniteServer="false" name="requestArrivedReg" nameOffsetX="0" nameOffsetY="0" player="0" positionX="120" positionY="255" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="startVerificationReg" infiniteServer="false" name="startVerificationReg" nameOffsetX="0" nameOffsetY="0" player="0" positionX="645" positionY="255" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="stageRequestReg" infiniteServer="false" name="stageRequestReg" nameOffsetX="0" nameOffsetY="0" player="0" positionX="390" positionY="255" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="endValidationReg" infiniteServer="false" name="endValidationReg" nameOffsetX="0" nameOffsetY="0" player="0" positionX="915" positionY="255" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="180" displayName="true" distribution="constant" firingMode="Oldest" id="startDispatchReg" infiniteServer="false" name="startDispatchReg" nameOffsetX="0" nameOffsetY="0" player="0" positionX="165" positionY="765" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="180" displayName="true" distribution="constant" firingMode="Oldest" id="dispatchToWorker1" infiniteServer="false" name="dispatchToWorker1" nameOffsetX="0" nameOffsetY="0" player="0" positionX="450" positionY="780" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="requestArrivedCrit" infiniteServer="false" name="requestArrivedCrit" nameOffsetX="0" nameOffsetY="0" player="0" positionX="120" positionY="600" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="startVerificationCrit" infiniteServer="false" name="startVerificationCrit" nameOffsetX="0" nameOffsetY="0" player="0" positionX="645" positionY="600" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="stageRequestCrit" infiniteServer="false" name="stageRequestCrit" nameOffsetX="0" nameOffsetY="0" player="0" positionX="390" positionY="600" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="endValidationCrit" infiniteServer="false" name="endValidationCrit" nameOffsetX="0" nameOffsetY="0" player="0" positionX="915" positionY="600" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="startDispatchCrit" infiniteServer="false" name="startDispatchCrit" nameOffsetX="0" nameOffsetY="0" player="0" positionX="165" positionY="1110" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="180" displayName="true" distribution="constant" firingMode="Oldest" id="startDeploymentWorker1" infiniteServer="false" name="startDeploymentWorker1" nameOffsetX="0" nameOffsetY="0" player="0" positionX="765" positionY="780" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="180" displayName="true" distribution="constant" firingMode="Oldest" id="endDeploymentWorker1" infiniteServer="false" name="endDeploymentWorker1" nameOffsetX="0" nameOffsetY="0" player="0" positionX="1125" positionY="780" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="startDeploymentWorker2" infiniteServer="false" name="startDeploymentWorker2" nameOffsetX="0" nameOffsetY="0" player="0" positionX="780" positionY="1125" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="endDeploymentWorker2" infiniteServer="false" name="endDeploymentWorker2" nameOffsetX="0" nameOffsetY="0" player="0" positionX="1125" positionY="1125" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <transition angle="0" displayName="true" distribution="constant" firingMode="Oldest" id="dispatchToWorker2" infiniteServer="false" name="dispatchToWorker2" nameOffsetX="0" nameOffsetY="0" player="0" positionX="435" positionY="1125" priority="0" urgent="false" value="1.0" weight="1.0"/>
+    <arc id="A4" inscription="1" nameOffsetX="0" nameOffsetY="0" source="startVerificationReg" target="packageIsInVerificationReg" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="665" yCoord="270"/>
+      <arcpath arcPointType="false" id="1" xCoord="810" yCoord="270"/>
+    </arc>
+    <arc id="A6" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="validationService" target="startVerificationReg" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="660" yCoord="405"/>
+      <arcpath arcPointType="false" id="1" xCoord="660" yCoord="284"/>
+    </arc>
+    <arc id="A3" inscription="1" nameOffsetX="0" nameOffsetY="0" source="requestArrivedReg" target="requestReadyForProcessingReg" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="139" yCoord="265"/>
+      <arcpath arcPointType="false" id="1" xCoord="300" yCoord="270"/>
+    </arc>
+    <arc id="A7" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="stagingBuffer" target="stageRequestReg" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="405" yCoord="390"/>
+      <arcpath arcPointType="false" id="1" xCoord="405" yCoord="284"/>
+    </arc>
+    <arc id="A8" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="requestReadyForProcessingReg" target="stageRequestReg" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="329" yCoord="270"/>
+      <arcpath arcPointType="false" id="1" xCoord="400" yCoord="271"/>
+    </arc>
+    <arc id="A9" inscription="1" nameOffsetX="0" nameOffsetY="0" source="stageRequestReg" target="requestInStagingReg" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="410" yCoord="270"/>
+      <arcpath arcPointType="false" id="1" xCoord="510" yCoord="270"/>
+    </arc>
+    <arc id="A10" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="requestInStagingReg" target="startVerificationReg" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="539" yCoord="270"/>
+      <arcpath arcPointType="false" id="1" xCoord="655" yCoord="266"/>
+    </arc>
+    <arc id="A11" inscription="1" nameOffsetX="0" nameOffsetY="0" source="startVerificationReg" target="stagingBuffer" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="655" yCoord="276"/>
+      <arcpath arcPointType="false" id="1" xCoord="418" yCoord="398"/>
+    </arc>
+    <arc id="A12" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="packageIsInVerificationReg" target="endValidationReg" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="839" yCoord="268"/>
+      <arcpath arcPointType="false" id="1" xCoord="924" yCoord="266"/>
+    </arc>
+    <arc id="A13" inscription="1" nameOffsetX="0" nameOffsetY="0" source="endValidationReg" target="updateVerifiedReg" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="934" yCoord="270"/>
+      <arcpath arcPointType="false" id="1" xCoord="1035" yCoord="270"/>
+    </arc>
+    <arc id="A14" inscription="1" nameOffsetX="0" nameOffsetY="0" source="endValidationReg" target="validationService" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="924" yCoord="276"/>
+      <arcpath arcPointType="false" id="1" xCoord="673" yCoord="412"/>
+    </arc>
+    <arc id="A16" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="deploymentManager" target="startDispatchReg" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="179" yCoord="930"/>
+      <arcpath arcPointType="false" id="1" xCoord="179" yCoord="794"/>
+    </arc>
+    <arc id="A29" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="requestReadyForProcessingCrit" target="stageRequestCrit" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="329" yCoord="615"/>
+      <arcpath arcPointType="false" id="1" xCoord="400" yCoord="616"/>
+    </arc>
+    <arc id="A28" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="requestInStagingCrit" target="startVerificationCrit" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="539" yCoord="616"/>
+      <arcpath arcPointType="false" id="1" xCoord="655" yCoord="621"/>
+    </arc>
+    <arc id="A30" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="packageIsInVerificationCrit" target="endValidationCrit" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="839" yCoord="616"/>
+      <arcpath arcPointType="false" id="1" xCoord="924" yCoord="621"/>
+    </arc>
+    <arc id="A34" inscription="1" nameOffsetX="0" nameOffsetY="0" source="startVerificationCrit" target="packageIsInVerificationCrit" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="665" yCoord="615"/>
+      <arcpath arcPointType="false" id="1" xCoord="810" yCoord="615"/>
+    </arc>
+    <arc id="A35" inscription="1" nameOffsetX="0" nameOffsetY="0" source="requestArrivedCrit" target="requestReadyForProcessingCrit" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="139" yCoord="620"/>
+      <arcpath arcPointType="false" id="1" xCoord="300" yCoord="615"/>
+    </arc>
+    <arc id="A36" inscription="1" nameOffsetX="0" nameOffsetY="0" source="stageRequestCrit" target="requestInStagingCrit" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="410" yCoord="615"/>
+      <arcpath arcPointType="false" id="1" xCoord="510" yCoord="615"/>
+    </arc>
+    <arc id="A37" inscription="1" nameOffsetX="0" nameOffsetY="0" source="endValidationCrit" target="updateVerifiedCrit" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="934" yCoord="615"/>
+      <arcpath arcPointType="false" id="1" xCoord="1020" yCoord="615"/>
+    </arc>
+    <arc id="A42" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="deploymentManager" target="startDispatchCrit" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="179" yCoord="961"/>
+      <arcpath arcPointType="false" id="1" xCoord="179" yCoord="1110"/>
+    </arc>
+    <arc id="A46" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="stagingBuffer" target="stageRequestCrit" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="405" yCoord="421"/>
+      <arcpath arcPointType="false" id="1" xCoord="405" yCoord="600"/>
+    </arc>
+    <arc id="A47" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="validationService" target="startVerificationCrit" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="660" yCoord="435"/>
+      <arcpath arcPointType="false" id="1" xCoord="660" yCoord="600"/>
+    </arc>
+    <arc id="A48" inscription="1" nameOffsetX="0" nameOffsetY="0" source="endValidationCrit" target="validationService" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="924" yCoord="611"/>
+      <arcpath arcPointType="false" id="1" xCoord="672" yCoord="428"/>
+    </arc>
+    <arc id="A49" inscription="1" nameOffsetX="0" nameOffsetY="0" source="startVerificationCrit" target="stagingBuffer" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="655" yCoord="611"/>
+      <arcpath arcPointType="false" id="1" xCoord="417" yCoord="415"/>
+    </arc>
+    <arc id="A39" inscription="1" nameOffsetX="0" nameOffsetY="0" source="dispatchToWorker1" target="updateDispatchedWorker1" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="470" yCoord="794"/>
+      <arcpath arcPointType="true" id="1" xCoord="615" yCoord="795"/>
+    </arc>
+    <arc id="A40" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateDispatchedWorker1" target="startDeploymentWorker1" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="645" yCoord="795"/>
+      <arcpath arcPointType="false" id="1" xCoord="774" yCoord="795"/>
+    </arc>
+    <arc id="A41" inscription="1" nameOffsetX="0" nameOffsetY="0" source="startDeploymentWorker1" target="updateIsBeingDeployedWorker1" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="784" yCoord="794"/>
+      <arcpath arcPointType="false" id="1" xCoord="960" yCoord="795"/>
+    </arc>
+    <arc id="A44" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateIsBeingDeployedWorker1" target="endDeploymentWorker1" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="990" yCoord="795"/>
+      <arcpath arcPointType="false" id="1" xCoord="1135" yCoord="795"/>
+    </arc>
+    <arc id="A42" inscription="1" nameOffsetX="0" nameOffsetY="0" source="endDeploymentWorker1" target="completion" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="1140" yCoord="810"/>
+      <arcpath arcPointType="false" id="1" xCoord="1140" yCoord="945"/>
+    </arc>
+    <arc id="I34" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateIsBeingDeployedWorker1" target="dispatchToWorker1" type="tapnInhibitor" weight="1">
+      <arcpath arcPointType="false" id="0" xCoord="960" yCoord="799"/>
+      <arcpath arcPointType="false" id="1" xCoord="720" yCoord="870"/>
+      <arcpath arcPointType="false" id="2" xCoord="470" yCoord="800"/>
+    </arc>
+    <arc id="I35" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateDispatchedWorker1" target="dispatchToWorker1" type="tapnInhibitor" weight="1">
+      <arcpath arcPointType="false" id="0" xCoord="616" yCoord="789"/>
+      <arcpath arcPointType="false" id="1" xCoord="525" yCoord="750"/>
+      <arcpath arcPointType="false" id="2" xCoord="470" yCoord="787"/>
+    </arc>
+    <arc id="A45" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateDispatchedWorker2" target="startDeploymentWorker2" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="644" yCoord="1140"/>
+      <arcpath arcPointType="false" id="1" xCoord="790" yCoord="1141"/>
+    </arc>
+    <arc id="A52" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateIsBeingDeployedWorker2" target="endDeploymentWorker2" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="989" yCoord="1140"/>
+      <arcpath arcPointType="false" id="1" xCoord="1135" yCoord="1141"/>
+    </arc>
+    <arc id="A53" inscription="1" nameOffsetX="0" nameOffsetY="0" source="startDeploymentWorker2" target="updateIsBeingDeployedWorker2" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="800" yCoord="1140"/>
+      <arcpath arcPointType="false" id="1" xCoord="960" yCoord="1140"/>
+    </arc>
+    <arc id="A46" inscription="1" nameOffsetX="0" nameOffsetY="0" source="dispatchToWorker2" target="updateDispatchedWorker2" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="455" yCoord="1139"/>
+      <arcpath arcPointType="false" id="1" xCoord="615" yCoord="1140"/>
+    </arc>
+    <arc id="I40" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateDispatchedWorker2" target="dispatchToWorker2" type="tapnInhibitor" weight="1">
+      <arcpath arcPointType="false" id="0" xCoord="616" yCoord="1133"/>
+      <arcpath arcPointType="false" id="1" xCoord="555" yCoord="1095"/>
+      <arcpath arcPointType="false" id="2" xCoord="455" yCoord="1133"/>
+    </arc>
+    <arc id="I41" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateIsBeingDeployedWorker2" target="dispatchToWorker2" type="tapnInhibitor" weight="1">
+      <arcpath arcPointType="false" id="0" xCoord="960" yCoord="1143"/>
+      <arcpath arcPointType="false" id="1" xCoord="750" yCoord="1170"/>
+      <arcpath arcPointType="false" id="2" xCoord="455" yCoord="1146"/>
+    </arc>
+    <arc id="A56" inscription="1" nameOffsetX="0" nameOffsetY="0" source="endDeploymentWorker2" target="completion" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="1140" yCoord="1126"/>
+      <arcpath arcPointType="false" id="1" xCoord="1140" yCoord="976"/>
+    </arc>
+    <arc id="A43" inscription="1" nameOffsetX="0" nameOffsetY="0" source="startDispatchReg" target="updateIsBeingDispatched" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="184" yCoord="778"/>
+      <arcpath arcPointType="false" id="1" xCoord="393" yCoord="950"/>
+    </arc>
+    <arc id="A47" inscription="1" nameOffsetX="0" nameOffsetY="0" source="startDispatchCrit" target="updateIsBeingDispatched" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="184" yCoord="1124"/>
+      <arcpath arcPointType="false" id="1" xCoord="393" yCoord="968"/>
+    </arc>
+    <arc id="A54" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateIsBeingDispatched" target="dispatchToWorker1" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="411" yCoord="945"/>
+      <arcpath arcPointType="false" id="1" xCoord="465" yCoord="810"/>
+    </arc>
+    <arc id="A55" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateIsBeingDispatched" target="dispatchToWorker2" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="409" yCoord="974"/>
+      <arcpath arcPointType="false" id="1" xCoord="450" yCoord="1126"/>
+    </arc>
+    <arc id="A57" inscription="1" nameOffsetX="0" nameOffsetY="0" source="dispatchToWorker2" target="deploymentManager" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="445" yCoord="1141"/>
+      <arcpath arcPointType="false" id="1" xCoord="191" yCoord="954"/>
+    </arc>
+    <arc id="A56" inscription="1" nameOffsetX="0" nameOffsetY="0" source="dispatchToWorker1" target="deploymentManager" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="460" yCoord="795"/>
+      <arcpath arcPointType="false" id="1" xCoord="193" yCoord="938"/>
+    </arc>
+    <arc id="A58" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateVerifiedReg" target="startDispatchReg" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="1066" yCoord="270"/>
+      <arcpath arcPointType="false" id="1" xCoord="1125" yCoord="270"/>
+      <arcpath arcPointType="false" id="2" xCoord="1125" yCoord="675"/>
+      <arcpath arcPointType="false" id="3" xCoord="120" yCoord="675"/>
+      <arcpath arcPointType="false" id="4" xCoord="120" yCoord="780"/>
+      <arcpath arcPointType="false" id="5" xCoord="174" yCoord="779"/>
+    </arc>
+    <arc id="I48" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateVerifiedCrit" target="startDispatchReg" type="tapnInhibitor" weight="1">
+      <arcpath arcPointType="false" id="0" xCoord="1034" yCoord="629"/>
+      <arcpath arcPointType="false" id="1" xCoord="1035" yCoord="720"/>
+      <arcpath arcPointType="false" id="2" xCoord="180" yCoord="720"/>
+      <arcpath arcPointType="false" id="3" xCoord="179" yCoord="765"/>
+    </arc>
+    <arc id="A57" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="updateVerifiedCrit" target="startDispatchCrit" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="1034" yCoord="629"/>
+      <arcpath arcPointType="false" id="1" xCoord="1035" yCoord="660"/>
+      <arcpath arcPointType="false" id="2" xCoord="60" yCoord="660"/>
+      <arcpath arcPointType="false" id="3" xCoord="60" yCoord="1125"/>
+      <arcpath arcPointType="false" id="4" xCoord="174" yCoord="1126"/>
+    </arc>
+    <arc id="A50" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="generator" target="requestArrivedReg" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="134" yCoord="405"/>
+      <arcpath arcPointType="false" id="1" xCoord="134" yCoord="284"/>
+    </arc>
+    <arc id="A51" inscription="[0,inf)" nameOffsetX="0" nameOffsetY="0" source="generator" target="requestArrivedCrit" type="timed" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="134" yCoord="435"/>
+      <arcpath arcPointType="false" id="1" xCoord="134" yCoord="600"/>
+    </arc>
+    <arc id="A58" inscription="1" nameOffsetX="0" nameOffsetY="0" source="requestArrivedCrit" target="generator" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="139" yCoord="610"/>
+      <arcpath arcPointType="false" id="1" xCoord="195" yCoord="510"/>
+      <arcpath arcPointType="false" id="2" xCoord="143" yCoord="432"/>
+    </arc>
+    <arc id="A52" inscription="1" nameOffsetX="0" nameOffsetY="0" source="requestArrivedReg" target="generator" type="normal" weight="1">
+      <hlinscription>
+        <text>1'dot</text>
+        <structure>
+          <numberof>
+            <subterm>
+              <numberconstant value="1">
+                <positive/>
+              </numberconstant>
+            </subterm>
+            <subterm>
+              <useroperator declaration="dot"/>
+            </subterm>
+          </numberof>
+        </structure>
+      </hlinscription>
+      <arcpath arcPointType="false" id="0" xCoord="139" yCoord="274"/>
+      <arcpath arcPointType="true" id="1" xCoord="195" yCoord="360"/>
+      <arcpath arcPointType="false" id="2" xCoord="145" yCoord="409"/>
+    </arc>
+  </net>
+  <query active="true" algorithmOption="CERTAIN_ZERO" approximationDenominator="0" capacity="4" colorFixpoint="false" coloredReduction="false" discreteInclusion="false" enableOverApproximation="false" enableUnderApproximation="false" extrapolationOption="AUTOMATIC" gcd="false" hashTableSize="MB_16" inclusionPlaces="*NONE*" name="Buffer safety" overApproximation="false" pTrie="false" partitioning="false" reduction="true" reductionOption="VerifyPN" searchOption="DFS" symmetricVars="false" symmetry="false" timeDarts="false" traceOption="NONE" type="CTL" useExplicitSearch="false" useQueryReduction="true" useSiphonTrapAnalysis="false" useStubbornReduction="true" useTarOption="false" useTarjan="true">
+    <formula>
+      <all-paths>
+        <globally>
+          <integer-le>
+            <tokens-count>
+              <place>TAPN1.requestInStagingReg</place>
+            </tokens-count>
+            <integer-constant>3</integer-constant>
+          </integer-le>
+        </globally>
+      </all-paths>
+    </formula>
+  </query>
+  <query active="true" algorithmOption="CERTAIN_ZERO" approximationDenominator="0" capacity="4" colorFixpoint="false" coloredReduction="false" discreteInclusion="false" enableOverApproximation="false" enableUnderApproximation="false" extrapolationOption="AUTOMATIC" gcd="false" hashTableSize="MB_16" inclusionPlaces="*NONE*" name="Deadlock possibility" overApproximation="false" pTrie="false" partitioning="false" reduction="true" reductionOption="VerifyPN" searchOption="DFS" symmetricVars="false" symmetry="false" timeDarts="false" traceOption="NONE" type="CTL" useExplicitSearch="false" useQueryReduction="true" useSiphonTrapAnalysis="false" useStubbornReduction="true" useTarOption="false" useTarjan="true">
+    <formula>
+      <exists-path>
+        <finally>
+          <deadlock/>
+        </finally>
+      </exists-path>
+    </formula>
+  </query>
+  <query active="true" algorithmOption="CERTAIN_ZERO" approximationDenominator="0" capacity="4" colorFixpoint="false" coloredReduction="false" discreteInclusion="false" enableOverApproximation="false" enableUnderApproximation="false" extrapolationOption="null" gcd="false" hashTableSize="null" inclusionPlaces="*NONE*" name="Priority Enforcement" overApproximation="false" pTrie="false" partitioning="false" reduction="true" reductionOption="VerifyPN" searchOption="RANDOMHEURISTIC" symmetricVars="false" symmetry="false" timeDarts="false" traceOption="NONE" type="CTL" useExplicitSearch="false" useQueryReduction="true" useSiphonTrapAnalysis="false" useStubbornReduction="true" useTarOption="false" useTarjan="true">
+    <formula>
+      <all-paths>
+        <globally>
+          <negation>
+            <conjunction>
+              <integer-ge>
+                <tokens-count>
+                  <place>TAPN1.updateVerifiedCrit</place>
+                </tokens-count>
+                <integer-constant>1</integer-constant>
+              </integer-ge>
+              <is-fireable>
+                <transition>TAPN1.startDispatchReg</transition>
+              </is-fireable>
+            </conjunction>
+          </negation>
+        </globally>
+      </all-paths>
+    </formula>
+  </query>
+  <query active="true" algorithmOption="CERTAIN_ZERO" approximationDenominator="0" capacity="4" colorFixpoint="false" coloredReduction="false" discreteInclusion="false" enableOverApproximation="false" enableUnderApproximation="false" extrapolationOption="null" gcd="false" hashTableSize="null" inclusionPlaces="*NONE*" name="Critical update progress" overApproximation="false" pTrie="false" partitioning="false" reduction="true" reductionOption="VerifyPN" searchOption="HEURISTIC" symmetricVars="false" symmetry="false" timeDarts="false" traceOption="NONE" type="CTL" useExplicitSearch="false" useQueryReduction="true" useSiphonTrapAnalysis="false" useStubbornReduction="true" useTarOption="false" useTarjan="true">
+    <formula>
+      <negation>
+        <exists-path>
+          <finally>
+            <conjunction>
+              <integer-ge>
+                <tokens-count>
+                  <place>TAPN1.requestReadyForProcessingCrit</place>
+                </tokens-count>
+                <integer-constant>1</integer-constant>
+              </integer-ge>
+              <all-paths>
+                <globally>
+                  <integer-eq>
+                    <tokens-count>
+                      <place>TAPN1.completion</place>
+                    </tokens-count>
+                    <integer-constant>0</integer-constant>
+                  </integer-eq>
+                </globally>
+              </all-paths>
+            </conjunction>
+          </finally>
+        </exists-path>
+      </negation>
+    </formula>
+  </query>
+  <query active="true" algorithmOption="CERTAIN_ZERO" approximationDenominator="0" capacity="4" colorFixpoint="false" coloredReduction="false" discreteInclusion="false" enableOverApproximation="false" enableUnderApproximation="false" extrapolationOption="null" gcd="false" hashTableSize="null" inclusionPlaces="*NONE*" name="Regular update starvation" overApproximation="false" pTrie="false" partitioning="false" reduction="true" reductionOption="VerifyPN" searchOption="HEURISTIC" symmetricVars="false" symmetry="false" timeDarts="false" traceOption="NONE" type="CTL" useExplicitSearch="false" useQueryReduction="true" useSiphonTrapAnalysis="false" useStubbornReduction="true" useTarOption="false" useTarjan="true">
+    <formula>
+      <exists-path>
+        <globally>
+          <negation>
+            <is-fireable>
+              <transition>TAPN1.startDispatchReg</transition>
+            </is-fireable>
+          </negation>
+        </globally>
+      </exists-path>
+    </formula>
+  </query>
+  <feature isColored="false" isGame="false" isStochastic="false" isTimed="false"/>
+</pnml>
